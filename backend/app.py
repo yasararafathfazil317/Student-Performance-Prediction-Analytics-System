@@ -1,3 +1,9 @@
+import os
+os.environ["OPENBLAS_NUM_THREADS"] = "1"
+os.environ["MKL_NUM_THREADS"] = "1"
+os.environ["OMP_NUM_THREADS"] = "1"
+os.environ["NUMEXPR_NUM_THREADS"] = "1"
+
 from flask import Flask
 from flask_cors import CORS
 from database.db import init_db
@@ -35,4 +41,4 @@ if __name__ == '__main__':
     # Make sure datasets and saved_models directories exist
     os.makedirs(os.path.join(os.path.dirname(__file__), 'datasets'), exist_ok=True)
     os.makedirs(os.path.join(os.path.dirname(__file__), 'saved_models'), exist_ok=True)
-    app.run(debug=True, port=5000)
+    app.run(debug=True, port=5000, use_reloader=False)
