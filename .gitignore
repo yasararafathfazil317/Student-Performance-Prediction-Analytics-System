@@ -1,0 +1,25 @@
+# Python virtual environment and caches
+backend/venv/
+backend/__pycache__/
+backend/models/__pycache__/
+backend/routes/__pycache__/
+backend/database/__pycache__/
+backend/**/*.pyc
+backend/instance/
+backend/.env
+backend/check_gemini.py
+
+# Node dependencies and builds
+frontend/node_modules/
+frontend/dist/
+frontend/.env*
+
+# Local ZIP references
+*.zip
+stitch_ai_design_reference/
+
+# OS and IDE configuration files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
