@@ -41,4 +41,4 @@ if __name__ == '__main__':
     # Make sure datasets and saved_models directories exist
     os.makedirs(os.path.join(os.path.dirname(__file__), 'datasets'), exist_ok=True)
     os.makedirs(os.path.join(os.path.dirname(__file__), 'saved_models'), exist_ok=True)
-    app.run(debug=True, port=5000, use_reloader=False)
+    app.run(host='0.0.0.0', debug=True, port=5000, use_reloader=False)
